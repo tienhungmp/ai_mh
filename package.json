@@ -1,0 +1,15 @@
+{
+    "name": "ai-fullstack",
+    "private": true,
+    "workspaces": [
+      "frontend",
+      "backend"
+    ],
+    "scripts": {
+      "dev": "concurrently \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\""
+    },
+    "devDependencies": {
+      "concurrently": "^8.0.0"
+    }
+  }
+  
